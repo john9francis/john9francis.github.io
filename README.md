@@ -6,10 +6,9 @@
 
 [🦋 @john9francis.com](https://bsky.app/profile/john9francis.com)
 
-[patreon](https://patreon.com/john9francis?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
-
 ## Current announcements
-[Monte carlo modeler](https://montecarlomodeler.com) is now officially published! I need alpha testers before I give the public full access, so for now just check out the "browse public models" section. If you are interested in helping test the website, shoot me an email at montecarlomodeler@gmail.com
+
+I am actively developing a deck-builder roguelike game called [Card reaper](https://john9francis.itch.io/card-reaper-2). Check out the demo and let me know what you think so far!
 
 ## About me:
 I am from Orem UT, and attended BYU - Idaho in Rexburg ID where I got my bachelor's degree in physics. I am currently working on a master's degree in medical physics at the University of Florida (go gators! 🦎)
